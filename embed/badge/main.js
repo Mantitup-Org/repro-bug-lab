@@ -1,4 +1,4 @@
-import { colors } from "./colors.js";
+import { colors } from "./theme.js";
 import { exampleResults } from "../../src/data/examples.ts";
 
 export function badge(name) {
