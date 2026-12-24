@@ -14,3 +14,4 @@
 - Fix a typo in the changelog
 - Describe page numbers
 - Mention the release feed
+- Explain share links
