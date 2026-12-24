@@ -5,7 +5,7 @@ import { safetyPoints, safetySection } from "@/data/safety";
 import { Container } from "@/components/ui/container";
 import { RichText } from "@/components/ui/rich-text";
 import { SectionIntro } from "@/components/ui/section-heading";
-import { SafetyArt } from "@/components/illustrations/safety";
+import { SafetyArt } from "@/components/illustrations/safety-art";
 
 const icons = { copy: CodeFileIcon, secrets: LockIcon, local: MonitorIcon };
 
