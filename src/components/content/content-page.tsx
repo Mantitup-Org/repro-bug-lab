@@ -1,5 +1,4 @@
 import { PenIcon } from "@solar-icons/react/linear";
-import { notFound } from "next/navigation";
 
 import { site } from "@/config/site";
 import { Eyebrow } from "@/components/ui/section-heading";
@@ -24,7 +23,6 @@ export const proseClasses = [
 /** One page of a collection: its title, its MDX and links onward. */
 export async function ContentPage({ collection, slug }: { collection: Collection; slug: string }) {
   const item = findItem(collection, slug);
-  if (!item) notFound();
   const { default: Content } = await collection.load(slug);
   const source = `${site.repository}/blob/main/website/src/content${collection.basePath}/${slug}.mdx`;
   return (
