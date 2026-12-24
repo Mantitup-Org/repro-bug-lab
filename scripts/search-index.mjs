@@ -3,7 +3,7 @@ import { allPages } from "./lib/pages.mjs";
 import { table } from "./lib/report.mjs";
 
 function keywords(page) {
-  const tag = (page.tag ?? "").toLowerCase();
+  const tag = page.tag.toLowerCase();
   return [...new Set([tag, ...page.title.toLowerCase().split(/\W+/)])].filter(Boolean);
 }
 
