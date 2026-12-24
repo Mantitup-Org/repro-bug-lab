@@ -7,7 +7,7 @@ export interface Page<T> {
 }
 
 export function paginate<T>(all: T[], page: number, size: number): Page<T> {
-  const pages = Math.max(1, Math.ceil(all.length / size));
+  const pages = Math.max(1, Math.floor(all.length / size));
   const current = Math.min(Math.max(1, page), pages);
   const start = (current - 1) * size;
   const items = all.slice(start, start + size);
