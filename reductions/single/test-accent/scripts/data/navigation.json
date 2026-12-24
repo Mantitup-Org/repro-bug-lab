@@ -1,0 +1,7 @@
+{
+  "id": "root",
+  "children": [
+    { "id": "docs", "children": [{ "id": "commands", "children": [] }, { "id": "failures", "children": [{ "ref": "guides" }] }] },
+    { "id": "guides", "children": [{ "ref": "docs" }] }
+  ]
+}

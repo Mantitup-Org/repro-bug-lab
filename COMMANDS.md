@@ -1,6 +1,13 @@
 # Repro commands for this lab
 
-Run them in PowerShell from this folder. `good` is the last commit where every check passed.
+Run them from this folder, after `npm install`. In a fresh clone the bug branches exist only on the remote, so create them first:
+
+```sh
+git branch -r | grep origin/bug/ | sed "s|.*origin/||" | xargs -I{} git branch {} origin/{}
+```
+
+Or put `origin/` before a branch name, such as `--bad origin/bug/simplify-slugify`.
+ `good` is the last commit where every check passed.
 Each bug also has its own `bug/...` branch with 20 harmless commits around it, so `bisect` can find the one that broke it. You never need to switch branches.
 
 ## Find the commit that caused each bug
@@ -45,10 +52,10 @@ repro bisect . --good good --bad bug/simplify-the-checksum --run "node scripts/b
 
 ### Broken builds
 
-For the two Next.js builds, first put the temp folder on this drive, or the healthy commits fail too:
+On Windows, the two Next.js builds need the temp folder on the same drive as this project, or the healthy commits fail too. If yours are on different drives, set it first, for example:
 
 ```powershell
-$env:TEMP = "E:\repro-head\.repro-tmp"; $env:TMP = $env:TEMP
+mkdir D:\repro-tmp; $env:TEMP = "D:\repro-tmp"; $env:TMP = $env:TEMP
 ```
 
 ```powershell

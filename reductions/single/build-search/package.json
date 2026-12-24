@@ -1,0 +1,19 @@
+{
+  "name": "repro-bug-lab",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A broken copy of the Repro website, for trying Repro on. Never deploy it.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build --webpack",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "build:search": "vite build --config embed/search/vite.config.mjs",
+    "build:badge": "vite build --config embed/badge/vite.config.mjs",
+    "build:sitemap": "vite build --config embed/sitemap/vite.config.mjs"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "vitest": "^4.1.12"
+  }
+}
