@@ -11,7 +11,7 @@ import { ProDocsLink } from "./pro-docs-link";
 /** The sidebar list of one collection. The first page is also its home. */
 export function ContentNav({ basePath, groups }: { basePath: string; groups: ContentGroup[] }) {
   const pathname = usePathname();
-  const first = groups[0]?.items[0]?.slug;
+  const first = groups[0]?.pages[0]?.slug;
   return (
     <nav aria-label={contentLabels.pages} className="space-y-7">
       {groups.map((group) => (
