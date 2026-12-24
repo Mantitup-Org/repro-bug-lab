@@ -115,7 +115,7 @@ export const docs: ContentGroup[] = [
       },
       {
         slug: "speed",
-        title: "Speed",
+        title: "Speed, up to 90% faster",
         description: "Why most reductions take seconds, not hours.",
       },
     ],

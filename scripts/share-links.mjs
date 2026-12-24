@@ -6,7 +6,7 @@ function readable(url) {
 }
 
 function shareUrl(page) {
-  return `https://x.com/intent/post?text=${encodeURIComponent(page.title)}`;
+  return `https://x.com/intent/post?text=${page.title}`;
 }
 
 for (const page of allPages()) console.log(readable(shareUrl(page)));
