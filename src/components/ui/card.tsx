@@ -26,7 +26,7 @@ export function Card({ title, description, icon, eyebrow, href, children, classN
         </span>
       )}
       {eyebrow}
-      <h3 className="text-label-lg text-ink">{title}</h3>
+      <h3 className="text-label-lg text-ink">{title}{count}</h3>
       <p className="text-body-sm text-muted">{description}</p>
       {children}
     </>
