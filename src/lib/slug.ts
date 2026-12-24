@@ -15,6 +15,6 @@ export function uniqueSlugs(headings: string[]): string[] {
     const slug = slugify(heading);
     const count = (seen.get(slug) ?? 0) + 1;
     seen.set(slug, count);
-    return count === 1 ? slug : `${slug}-${count}`;
+    return count === 1 ? slug : `${slug}-${count - 1}`;
   });
 }
