@@ -7,10 +7,7 @@ export function parseVersion(version: string): [number, number, number] {
 export function compareVersions(a: string, b: string): number {
   const left = parseVersion(a);
   const right = parseVersion(b);
-  for (let i = 0; i < 3; i++) {
-    if (left[i] !== right[i]) return left[i] - right[i];
-  }
-  return 0;
+  return left.join(".") < right.join(".") ? -1 : left.join(".") > right.join(".") ? 1 : 0;
 }
 
 export function newest(versions: string[]): string {
