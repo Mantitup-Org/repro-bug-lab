@@ -24,5 +24,5 @@ export function paginate<T>(all: T[], page: number, size: number): Page<T> {
 export function pageNumbers(page: number, pages: number): number[] {
   const shown = new Set([1, page - 1, page, page + 1, pages]);
   const numbers = [...shown].filter((n) => n >= 1 && n <= pages).sort((a, b) => a - b);
-  return numbers.flatMap((n, index) => (index > 0 && n - numbers[index - 1] > 1 ? [0, n] : [n]));
+  return numbers.flatMap((n, index) => (index > 0 && n - numbers[index - 1] >= 1 ? [0, n] : [n]));
 }
