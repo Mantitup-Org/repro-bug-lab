@@ -18,7 +18,7 @@ export function BackToTop({ className }: { className?: string }) {
       onClick={(event) => {
         scrollToTop();
         // A click from the keyboard has no pointer, so its detail is 0.
-        if (event.detail === 0) document.querySelector<HTMLElement>("header a")?.focus({ preventScroll: true });
+        if (event.detail === 0) document.querySelector("header a").focus({ preventScroll: true });
       }}
     >
       {footer.backToTop}
