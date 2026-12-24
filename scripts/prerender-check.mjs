@@ -3,7 +3,7 @@ import { readFile } from "node:fs/promises";
 import { allPages } from "./lib/pages.mjs";
 
 async function loadPage(page) {
-  const source = await readFile(`src/content/${page.section}/${page.slug}.mdx`, "utf8");
+  const source = await readFile(page.file.path, "utf8");
   return { href: page.href, size: source.length };
 }
 
