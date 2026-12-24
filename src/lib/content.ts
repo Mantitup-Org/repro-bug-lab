@@ -24,7 +24,7 @@ export function neighbours(
   const items = allItems(collection);
   const index = items.findIndex((item) => item.slug === slug);
   return {
-    previous: index > 0 ? items[index - 1] : undefined,
+    previous: items.at(index - 1),
     next: index >= 0 && index < items.length - 1 ? items[index + 1] : undefined,
   };
 }
