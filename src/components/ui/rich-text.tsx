@@ -13,7 +13,7 @@ const pattern = /(`[^`]+`|\[[^\]]+\]\([^)]+\))/;
 export function RichText({ text }: { text: Copy }) {
   return (
     <>
-      {text.split(pattern).map((part, index) => {
+      {text.split(pattern).map((part, index: string) => {
         if (part.length > 2 && part.startsWith("`") && part.endsWith("`")) {
           return (
             <code key={index} className="font-mono text-[0.92em] text-ink">
