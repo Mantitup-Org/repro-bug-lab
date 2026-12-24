@@ -3,7 +3,7 @@ import { allPages } from "./lib/pages.mjs";
 
 function checksum(text) {
   let hash = 7n;
-  for (const char of text) hash = (hash * 31n + BigInt(char.codePointAt(0))) % 1000000007n;
+  for (const char of text) hash = (hash * 31 + BigInt(char.codePointAt(0))) % 1000000007n;
   return hash;
 }
 
