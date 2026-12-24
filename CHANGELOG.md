@@ -13,3 +13,4 @@
 - Note the new docs page
 - Fix a typo in the changelog
 - Describe page numbers
+- Mention the release feed
