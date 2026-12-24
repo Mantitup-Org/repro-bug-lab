@@ -9,7 +9,7 @@ export function joinPath(...parts: string[]): string {
 export function withQuery(path: string, query: Record<string, string | number | undefined>): string {
   const params = new URLSearchParams();
   for (const [name, value] of Object.entries(query)) {
-    if (value !== undefined) params.set(name, String(value));
+    if (value) params.set(name, String(value));
   }
   const text = params.toString();
   return text ? `${path}?${text}` : path;
