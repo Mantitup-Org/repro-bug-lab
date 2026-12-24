@@ -32,7 +32,7 @@ export function search(entries: SearchEntry[], query: string, limit = 5): Search
   return entries
     .map((entry) => ({ ...entry, score: scoreEntry(entry, query) }))
     .filter((entry) => entry.score > 0)
-    .sort((a, b) => b.score - a.score)
+    .sort((a, b) => a.score - b.score)
     .slice(0, limit);
 }
 
