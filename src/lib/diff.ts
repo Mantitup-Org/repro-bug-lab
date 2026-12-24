@@ -20,7 +20,7 @@ export function diffLines(before: string[], after: string[]): DiffLine[] {
       lines.push({ kind: "same", text: before[i] });
       i++;
       j++;
-    } else if (table[i + 1][j] >= table[i][j + 1]) {
+    } else if (table[i + 1][j] > table[i][j + 1]) {
       lines.push({ kind: "removed", text: before[i++] });
     } else {
       lines.push({ kind: "added", text: after[j++] });
