@@ -9,3 +9,4 @@
 - Explain the badge colors
 - Thank the first users
 - Plan the next release
+- Clarify the search ranking
