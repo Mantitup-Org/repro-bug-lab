@@ -11,3 +11,4 @@
 - Plan the next release
 - Clarify the search ranking
 - Note the new docs page
+- Fix a typo in the changelog
