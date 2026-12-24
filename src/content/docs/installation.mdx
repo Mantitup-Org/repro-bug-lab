@@ -1,0 +1,50 @@
+Install Repro from npm. It is a single program, and it reads your project with the tools the project already has installed, such as its own TypeScript compiler.
+
+## Requirements
+
+- **Node.js 18 or later.** Repro has been tested most with Node.js 24.
+- **The project's dependencies, installed.** Repro uses the packages in the project's own `node_modules`.
+
+## Run it without installing
+
+```sh
+npx @mantitup/repro scan .
+```
+
+## Install it
+
+This puts `repro` on your path, which the rest of the docs use.
+
+```sh
+npm install --global @mantitup/repro
+```
+
+Check that it works:
+
+```sh
+repro --version
+repro --help
+```
+
+## Platforms
+
+There are builds for Windows, macOS and Linux, on x64 and arm64. npm downloads only the one for your computer.
+
+Windows is the most tested. The automated tests also run on Linux. On macOS, each release is only checked to start. If something goes wrong there, please [open an issue](https://github.com/Mantitup-Org/repro/issues) with what you see.
+
+<Callout type="tip" title="“The package … is not installed”">
+  The program for your computer is an optional dependency. If npm is set to skip those, install again without `--omit=optional`.
+</Callout>
+
+## Update and uninstall
+
+```sh
+npm install --global @mantitup/repro@latest
+npm uninstall --global @mantitup/repro
+```
+
+If you installed an earlier version with Cargo, remove it with `cargo uninstall repro`, so the old one does not run instead.
+
+## Build from source
+
+You only need this to work on Repro itself. See [Contributing](/docs/contributing).

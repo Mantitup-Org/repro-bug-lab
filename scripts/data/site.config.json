@@ -1,0 +1,5 @@
+{
+  "title": "Repro",
+  "origin": "https://repro.mantitup.tech",
+  "feeds": { "releases": "/releases.xml" }
+}
