@@ -3,5 +3,5 @@ export type TerminalTone = "plain" | "muted" | "ok" | "accent" | "error" | "stro
 
 export interface TerminalLine {
   tone: TerminalTone;
-  text: string;
+  content: string;
 }
