@@ -30,7 +30,7 @@ export const tools: Tool[] = [
     command: "repro issue ../orders-repro > issue.md",
   },
   {
-    id: "mcp",
+    id: "agent",
     href: "/docs/mcp",
     title: "MCP server",
     description: "Give your coding agent access to a trusted project. It can scan for failures and reduce the one you choose.",
