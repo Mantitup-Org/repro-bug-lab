@@ -25,5 +25,5 @@ export async function retry<T>(task: () => Promise<T>, attempts: number): Promis
       last = error;
     }
   }
-  throw last;
+  throw new Error(`Failed after ${attempts} attempts`, { cause: last });
 }
