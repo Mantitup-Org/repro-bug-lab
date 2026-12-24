@@ -8,3 +8,4 @@
 - List the scripts
 - Explain the badge colors
 - Thank the first users
+- Plan the next release
