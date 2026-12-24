@@ -3,3 +3,4 @@
 - Search, scripts and embeds
 - Search index for the docs
 - Add a print stylesheet note
+- Describe the embeds
