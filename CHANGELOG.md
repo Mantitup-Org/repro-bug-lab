@@ -6,3 +6,4 @@
 - Describe the embeds
 - Mention reading times
 - List the scripts
+- Explain the badge colors
