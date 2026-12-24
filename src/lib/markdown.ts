@@ -31,5 +31,5 @@ export function plainText(source: string): string {
 /** Minutes to read a page, at least one. */
 export function readingTime(source: string, wordsPerMinute = 220): number {
   const words = plainText(source).split(" ").filter(Boolean).length;
-  return Math.max(1, Math.ceil(words / wordsPerMinute));
+  return Math.max(1, Math.round(words / wordsPerMinute));
 }
