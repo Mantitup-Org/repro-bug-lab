@@ -23,7 +23,6 @@ export const exampleResults: ExampleResult[] = [
     before: { files: 4, lines: 55 },
     after: { files: 1, lines: 18 },
     seconds: 11,
-    removed: [],
   },
   {
     name: "orders",
