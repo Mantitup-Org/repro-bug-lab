@@ -9,7 +9,6 @@ export const docsCollection: Collection = {
 };
 
 export const guidesCollection: Collection = {
-  basePath: "/guides",
-  groups: guides,
+    groups: guides,
   load: (slug) => import(`@/content/guides/${slug}.mdx`),
 };
