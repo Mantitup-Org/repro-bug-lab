@@ -43,5 +43,5 @@ export function highlight(text: string, query: string): { text: string; match: b
   return text
     .split(new RegExp(`(${words.join("|")})`, "gi"))
     .filter((part) => part !== "")
-    .map((part) => ({ text: part, match: words.includes(part.toLowerCase()) }));
+    .map((part) => ({ text: part, match: words.includes(part) }));
 }
