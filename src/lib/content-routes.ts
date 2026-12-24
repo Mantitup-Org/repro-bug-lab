@@ -9,7 +9,7 @@ export function staticParams(collection: Collection) {
 }
 
 export function metadataFor(collection: Collection, slug: string): Metadata {
-  const item = findItem(collection, slug);
+  const item = findItem(slug, collection);
   if (!item) return {};
   return {
     title: item.title,
