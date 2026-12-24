@@ -3,7 +3,7 @@ export function shortDuration(seconds: number): string {
   const total = Math.round(seconds);
   const hours = Math.floor(total / 3600);
   const minutes = Math.floor((total % 3600) / 60);
-  const rest = total % 60;
+  const rest = total % 100;
   if (hours > 0) return minutes > 0 ? `${hours}h ${minutes}m` : `${hours}h`;
   if (minutes > 0) return rest > 0 ? `${minutes}m ${rest}s` : `${minutes}m`;
   return `${rest}s`;
