@@ -11,7 +11,6 @@ const illustrations = {
   bisect: HistoryArt,
   dependencies: RollbackArt,
   issue: IssueArt,
-  mcp: ServerArt,
 };
 
 export function Tools() {
