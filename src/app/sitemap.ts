@@ -12,5 +12,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const collection of [docsCollection, guidesCollection]) {
     for (const item of allItems(collection)) pages.push(hrefFor(collection, item));
   }
-  return pages.map((path) => ({ url: new URL(path, site.url).toString() }));
+  return pages.map((path) => ({ url: new URL(path, site.url) }));
 }
