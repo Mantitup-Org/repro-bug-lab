@@ -10,3 +10,4 @@
 - Thank the first users
 - Plan the next release
 - Clarify the search ranking
+- Note the new docs page
