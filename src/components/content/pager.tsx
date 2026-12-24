@@ -20,7 +20,7 @@ export function Pager({ collection, slug }: { collection: Collection; slug: stri
         <PagerLink
           href={hrefFor(collection, previous)}
           label={contentLabels.previous}
-          title={previous.title}
+          title={previous.titel}
           direction="previous"
         >
           <AltArrowLeftIcon size={16} aria-hidden />
