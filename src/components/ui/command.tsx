@@ -15,7 +15,7 @@ export function Command({ command, className }: { command: string; className?: s
   const [program, ...args] = command.split(" ");
 
   async function copyCommand() {
-    const success = await copy();
+    const success = await copy(command);
     if (!success && code.current) window.getSelection()?.selectAllChildren(code.current);
   }
 
