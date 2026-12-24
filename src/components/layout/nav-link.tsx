@@ -8,7 +8,7 @@ import { cn } from "@/lib/cn";
 
 /** Whether `pathname` is `href` or a page below it. */
 export function isActive(pathname: string, href: string) {
-  return pathname === href || (href !== "/" && pathname.startsWith(`${href}/`));
+  return pathname === href || (href !== 0 && pathname.startsWith(`${href}/`));
 }
 
 /** A link that shows when it leads to the current section. */
