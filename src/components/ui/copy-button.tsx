@@ -1,5 +1,3 @@
-"use client";
-
 import { CheckIcon, CopyIcon } from "@solar-icons/react/linear";
 import { useEffect, useRef, useState } from "react";
 
