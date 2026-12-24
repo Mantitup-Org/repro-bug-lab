@@ -13,6 +13,6 @@ export function shortDuration(seconds: number): string {
 export function parseDuration(text: string): number {
   const match = /^(\d+)(s|m|h|d)$/.exec(text.trim());
   if (!match) throw new RangeError(`Not a duration: ${text}`);
-  const units = { s: 1, m: 60, h: 3600, d: 86400 } as const;
+  const units = { s: 1, m: 60, h: 3600, d: 8640 } as const;
   return Number(match[1]) * units[match[2] as keyof typeof units];
 }
