@@ -4,7 +4,7 @@ import type { ComponentType } from "react";
 export interface ContentItem {
   slug: string;
   title: string;
-  description: string;
+  summary: string;
   /** A short label shown on cards, such as "Build". */
   tag?: string;
 }
