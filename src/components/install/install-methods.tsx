@@ -1,4 +1,4 @@
-import { installMethods } from "@/data/install";
+import { installMethod } from "@/data/install";
 import { CodeBlock } from "@/components/ui/code-block";
 
 /** Every way to install Repro, from `installMethods` in the data folder. */
