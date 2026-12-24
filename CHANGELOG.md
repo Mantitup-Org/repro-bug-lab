@@ -12,3 +12,4 @@
 - Clarify the search ranking
 - Note the new docs page
 - Fix a typo in the changelog
+- Describe page numbers
