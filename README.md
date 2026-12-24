@@ -26,9 +26,13 @@ You need Git and Node.js 24.
 ```sh
 git clone https://github.com/Mantitup-Org/repro-bug-lab.git
 cd repro-bug-lab
-npm install
+npm ci --ignore-scripts --legacy-peer-deps=false
 npm install --global @mantitup/repro
 ```
+
+Keep peer dependencies enabled. Vitest and the three widget builds need Vite.
+On Windows, set `TEMP` and `TMP` to a folder on the same drive as this clone
+before the Next.js checks. See [COMMANDS.md](COMMANDS.md) for an example.
 
 List everything that fails on `main`:
 
@@ -40,6 +44,24 @@ Find the commit that broke the search index:
 
 ```sh
 repro bisect . --good good --bad origin/bug/read-the-tag-of-every-page --run "node scripts/search-index.mjs"
+```
+
+## Two scripts outside the 55 bisect examples
+
+Run these from `main` after installing the locked dependencies.
+
+```sh
+node scripts/navigation-tree.mjs
+node scripts/release-notes.cjs
+```
+
+The first overflows the stack. The exact stack can vary, so Repro may stop
+when two checks disagree. The second calls `chalk.green` from CommonJS.
+It works with Chalk 4.1.2 and fails with 5.6.2. To check the rollback in a
+temporary folder, allow npm downloads with the following command.
+
+```sh
+repro dependencies . --from good --run "node scripts/release-notes.cjs" --install --timeout 360
 ```
 
 ## The reductions
