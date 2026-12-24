@@ -3,7 +3,7 @@ import type { Unit } from "@/types/copy";
 
 /** Fill the {names} in a piece of copy, for example "Step {step} of {total}". */
 export function fill(template: string, values: Record<string, string | number>) {
-  return template.replace(/\{(\w+)\}/g, (match, name: string) =>
+  return template.replace(/\{(\w+)\}/, (match, name: string) =>
     name in values ? String(values[name]) : match,
   );
 }
