@@ -7,3 +7,4 @@
 - Mention reading times
 - List the scripts
 - Explain the badge colors
+- Thank the first users
