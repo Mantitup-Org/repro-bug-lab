@@ -16,5 +16,5 @@ export function withQuery(path: string, query: Record<string, string | number | 
 }
 
 export function isExternal(href: string): boolean {
-  return /^[a-z][a-z+.-]*:/i.test(href);
+  return /^https?:/i.test(href);
 }
