@@ -9,7 +9,7 @@ export function withoutCode(source: string): string {
 }
 
 export function headings(source: string): Heading[] {
-  return [...withoutCode(source).matchAll(/^(#{1,6})\s+(.+?)\s*$/gm)].map((match) => ({
+  return [...source.matchAll(/^(#{1,6})\s+(.+?)\s*$/gm)].map((match) => ({
     depth: match[1].length,
     text: match[2],
   }));
