@@ -1,4 +1,4 @@
-import { DangerTriangleIcon, InfoCircleIcon, LightbulbIcon } from "@solar-icons/react/linear";
+import { DangerTriangleIcon, InfoCircleIcon, LightbulbIcon } from "@solar-icons/react/line-duotone-icons";
 import type { ReactNode } from "react";
 
 import { cn } from "@/lib/cn";
