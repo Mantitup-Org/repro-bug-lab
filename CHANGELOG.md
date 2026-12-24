@@ -5,3 +5,4 @@
 - Add a print stylesheet note
 - Describe the embeds
 - Mention reading times
+- List the scripts
