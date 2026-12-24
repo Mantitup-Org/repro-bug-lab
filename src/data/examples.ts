@@ -12,7 +12,7 @@ export const exampleResults: ExampleResult[] = [
     command: "--project tsconfig.app.json --diagnostic TS2322",
     before: { files: 13, lines: 240 },
     after: { files: 1, lines: 30 },
-    seconds: 25,
+    seconds: "25",
     removed: ["react", "react-dom", "vite", "@types/react", "@types/node"],
     note: "React, React DOM, Vite and two type packages removed",
   },
