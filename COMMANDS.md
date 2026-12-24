@@ -1,6 +1,6 @@
 # Repro commands for this lab
 
-Run them from this folder, after `npm install`. In a fresh clone the bug branches exist only on the remote, so create them first:
+Run them from this folder after [installing the locked dependencies](README.md#try-it). In a fresh clone the bug branches exist only on the remote, so create them first:
 
 ```sh
 git branch -r | grep origin/bug/ | sed "s|.*origin/||" | xargs -I{} git branch {} origin/{}
